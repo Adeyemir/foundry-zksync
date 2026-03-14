@@ -1,0 +1,21 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+
+# zkSync specific configurations
+[profile.default.zksync]
+enabled = true
+mode = "m"  # "m" for main chain, "s" for secondary chain
+fallback_oz_libraries = true
+
+# zkSync ERA Testnet configuration
+[rpc_endpoints]
+zksync_sepolia = "https://sepolia.era.zksync.dev"
+zksync_mainnet = "https://mainnet.era.zksync.io"
+
+[etherscan]
+zksync_sepolia = { key = "ZKSYNC_ETHERSCAN_API_KEY", url = "https://sepolia.explorer.zksync.io/api" }
+zksync_mainnet = { key = "ZKSYNC_ETHERSCAN_API_KEY", url = "https://explorer.zksync.io/api" }
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
